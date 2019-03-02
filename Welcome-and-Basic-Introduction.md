@@ -15,4 +15,4 @@ All in all this means a couple of main things:
 
 2. This API allows people to expand on existing archetypes in nice, organized way when adding additional poison cards to the poison archetype pool or extra shiv cards, etc. 
 
-3. You can add custom archetypes to your custom classes with ease, allowing for bigger but still tight card pools, and providing all the normal selection functionality that the API provides.
+3. You can add custom archetypes to your custom classes with ease, allowing for bigger but still tight card pools, and providing all the normal custom-selection functionality that the API provides if any players wishes to use it.
