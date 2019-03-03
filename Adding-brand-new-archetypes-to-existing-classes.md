@@ -1,4 +1,4 @@
-Adding new archetypes coudln't be easier!
+Adding brand new archetypes to existing classes coudln't be easier!
 
 #### Basic setup:
 1. Download this mod, add it (via the pom.xml) to your projects
