@@ -10,7 +10,7 @@ Adding brand new archetypes to existing classes couldn't be easier!
 #### Adding a new archetype:
 Assuming you have already made your cards (if not, make them first, it's probably easier to do this in one go) you will need to do 4 (technically 3) things:
 
-1. Create an archetype json file with the ID's of your card. It should look something like this:
+1. Create an archetype json file with the ID's of your card. Put this anywhere in your resources folder. It should look something like this:
 ```json
 {
   "archetypeAPI:ShivSilent": {
