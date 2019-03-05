@@ -1,6 +1,6 @@
 If you want to add new cards to existing archetypes:
 
-After you complete the basic setup (home page of the wiki), simply add the path to the Json location to the corresponding archetype array in `receivePostInitialize()` in your main mod file:
+After you complete the basic setup (home page of the wiki), simply add the path to the Json to the corresponding archetype arrayList in `receivePostInitialize()`, in your main mod file:
 
 ```java
   @Override
@@ -10,7 +10,7 @@ After you complete the basic setup (home page of the wiki), simply add the path 
         // Blah blah...
         // BaseMod.registerModBadge...
 
-        basicSilentArchetypeFiles.add("archetypeAPIResources/localization/eng/archetypes/theSilent/basic-Silent-Archetype.json");
+        basicSilentArchetypeFiles.add("yourModResources/localization/eng/archetypes/theSilent/cool-basic-Silent-Archetype-Expansion.json");
 ```
 
 That's it!
