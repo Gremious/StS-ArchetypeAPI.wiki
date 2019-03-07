@@ -1,22 +1,22 @@
-Adding brand new archetypes to existing classes couldn't be easier!
-
-
 #### Adding a new archetype:
-Assuming you have already made your cards (if not, make them first, it's probably easier to do this in one go) you will need to do 4 (technically 3) things:
+Make your cards first! Then come back here and read through this.
 
-1. Create an archetype json file with the ID's of your card. Put this anywhere in your resources folder. It should look something like this:
+1. In your resources folder, make a new directory called APIJsons. In there create an archetype Json file with the ID's of your card. It should look something like this:
 ```json
 {
-  "archetypeAPI:ShivSilent": {
-    "NAME": "Shiv",
+  "yourID:CoolSilent": { // While you can separate different Json objects in 1 file with ID's,
+                         // the mod loads the *whole* file. So use different files for different archetypes.
+    "NAME": "Cool", //The name of the archetype. This, like the ID, isn't actually used/displayed anywhere, 
+                    //but is useful for keeping track of archetypes.
     "CARD_IDS": [
-      "Blade Dance",
-      "Cloak And Dagger",
-      "Infinite Blades",
-      "Accuracy",
+      "Blade Dance",        //These are the IDs of the cards that appear in your archetype
+      "Cloak And Dagger",   //Don't worry about adding the same card in 2 different archetypes.
+      "Infinite Blades",    //Duplicates are cleared before adding cards to the pool,
+      "Accuracy",           //So if you have a card that fits in 2 places - add it in both.
       "Storm of Steel"
     ]
   }
+}
 }
 ```
 IF YOU ARE ADDING MULTIPLE ARCHETYPES, MAKE A UNIQUE JSON FILE FOR EACH ONE! When your archetype is loaded, *Every* single card ID in the json is loaded, even if they are separated with different objects/ID's!
