@@ -10,7 +10,9 @@ After you complete the basic setup (home page of the wiki), simply add the path 
         // Blah blah...
         // BaseMod.registerModBadge...
 
+        if (Loader.isModLoaded("archetypeapi")) {
         basicSilentArchetypeFiles.add("yourModResources/localization/eng/APIJsons/theSilent/cool-basic-Silent-Archetype-Expansion.json");
+        }
 ```
 
 That's it!
