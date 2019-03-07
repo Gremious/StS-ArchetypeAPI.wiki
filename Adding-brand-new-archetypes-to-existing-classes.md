@@ -47,9 +47,7 @@ public class ShivSilentArchetypeSelectCard extends AbstractArchetypeCard {
     private static final CardStrings cardStrings = CardCrawlGame.languagePack.getCardStrings(ID);
     public static final String NAME = cardStrings.NAME;
     public static final String DESCRIPTION = cardStrings.DESCRIPTION;
-
-    private static final UIStrings uiStrings = CardCrawlGame.languagePack.getUIString("archetypeAPI:Flavor");
-    public static final String FLAVOR_STRINGS[] = uiStrings.TEXT;
+    public static final String EXTENDED_DESCRIPTION[] = cardStrings.EXTENDED_DESCRIPTION;
 
     public static final CardColor COLOR = CardColor.GREEN;
     public static final CardType TYPE = CardType.ATTACK;
@@ -65,40 +63,24 @@ public class ShivSilentArchetypeSelectCard extends AbstractArchetypeCard {
 
     @Override
     public void archetypeEffect() { // This is the important necessary bit that adds your archetype.
-        shivSilent shivSilent = new shivSilent(); // Simply create a new instance of the archetype class you made in step 2.
+        ShivSilent shivSilent = new ShivSilent(); // Simply create a new instance of the archetype class you made in step 2.
     }
-
 
     @Override
-    public List<TooltipInfo> getCustomTooltips() { // I like to add custom tooltips on cards to show some of the cards
-        List<TooltipInfo> tips = new ArrayList<>(); // that will be added to the pool.
-        tips.add(new TooltipInfo(FLAVOR_STRINGS[0], FLAVOR_STRINGS[4]));
-        return tips;
+    public String getTooltipName() {     // The Abstract archetype card sets a custom tooltip by default.
+        return EXTENDED_DESCRIPTION[0];  // You can override that directly if you want multiple ones, or, 
+    }                                    // or simply pass the name and description in these two methods.
+                                         // You can also return null and it will set a default description.
+    @Override
+    public String getTooltipDesc() {
+        return EXTENDED_DESCRIPTION[1];
     }
-
 }
 ```
-TAGS: 
-```java
- public static AbstractCard.CardTags BASIC;
-    // For custom characters, tag the archetype selection card of the non-archetype cards/cards you want always included with this.
-    // THE ARCHETYPE TAGGED WITH THIS WILL *ALWAYS* BE ADDED TO THE CARDPOOL WHEN ROLLED RANDOMLY.
-    // This is also to make sure you load at least a minimal number of cards. So make sure that pool adds at least 1 of each type and rarity.
+TAGS: For explanations as to how to tag your cards correctly (Very Important!) please check:
 
-    public static AbstractCard.CardTags SINGLE;
-    // For single/core archetypes. Cards that say "poison" and only add the poison archetype and nothing more.
-    // KEEP IN MIND THAT IF THE PLAYER DOESN'T HAVE THE "CHOOSE ARCHETYPES ON RUN START" OPTION SELECTED,
-    // ONLY CARDS TAGGED WITH THIS WILL BE IN THE RANDOM AUTO-SELECT POOL. TAG UR CARDS!
-    // This is to prevent the following 2 groups from being randomly selected in place of an actual archetype:
-
-    public static AbstractCard.CardTags CUSTOM_MIX;
-    // For exmaple, an option card that says "Poison + Discard" and adds only cards in those archetypes to a run.
-
-    public static AbstractCard.CardTags OPTION;
-    // For a card that doesn't add an archetype to the pool itself, but perhaps edits it in some other way
-    // For exmaple "Upgrade all poison cards if any" or something like that.
-```
-
+https://github.com/Gremious/StS-ArchetypeAPI/blob/master/ArchetypeAPI/src/main/java/archetypeAPI/patches/ArchetypeCardTags.java
+      
 The latter 2 tags aren't currently utilized, but exist for future-proofing.
 
 4. Finally, add your archetype selection cards!
