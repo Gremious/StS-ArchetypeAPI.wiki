@@ -2,7 +2,7 @@
 Make your cards first! Then come back here and read through this.
 
 1. In your resources folder, make a new directory called APIJsons. In there create an archetype Json file with the ID's of your card. It should look something like this:
-```json
+```java
 {
   "yourID:CoolSilent": { // While you can separate different Json objects in 1 file with ID's,
                          // the mod loads the *whole* file. So use different files for different archetypes.
