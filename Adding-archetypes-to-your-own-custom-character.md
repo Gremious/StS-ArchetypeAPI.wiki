@@ -22,3 +22,6 @@ and implement the required methods:
     } 
 }
 ```
+
+Following that, go to the [Adding brand new archetypes to existing classes](https://github.com/Gremious/StS-ArchetypeAPI/wiki/Adding-brand-new-archetypes-to-existing-classes) page and follow that guide.
+On the final step, instead of adding the archetype selection cards to the pre-existing card pools (i.e. `silentArchetypeSelectCards` or `ironcladArchetypeSelectCards`) add them to your character's one (the one you created in the step above i.e. `theDefaultArchetypeSelectionCards `)
