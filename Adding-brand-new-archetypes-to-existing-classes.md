@@ -26,11 +26,11 @@ IF YOU ARE ADDING MULTIPLE ARCHETYPES, MAKE A UNIQUE JSON FILE FOR EACH ONE! Whe
 
 2. Create an archetype class that extends `abstractArchetype`. Create an empty **public static** array list, and call super with it:
 ```java
-public class ShivSilent extends abstractArchetype {
-    public static ArrayList<String> shivSilentArchetypeFiles = new ArrayList<>();
+public class CoolSilent extends abstractArchetype {
+    public static ArrayList<String> coolSilentArchetypeFiles = new ArrayList<>();
 
-    public ShivSilent() {
-        super(shivSilentArchetypeFiles);
+    public CoolSilent() {
+        super(coolSilentArchetypeFiles);
     }
 }
 ```
