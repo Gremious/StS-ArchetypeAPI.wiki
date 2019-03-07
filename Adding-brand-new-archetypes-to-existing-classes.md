@@ -1,7 +1,9 @@
 #### Adding a new archetype:
 Make your cards first! Then come back here and read through this.
+The cards you made will still also appear while playing normally, without ArchetypeAPI, if your mod's loaded. The API is an extension, not a necessity.
 
-1. In your resources folder, make a new directory called APIJsons. In there create an archetype Json file with the ID's of your card. It should look something like this:
+
+1. In your resources folder, make a new directory called APIJsons. In there create an archetype Json file with the ID's of your cards. It should look something like this:
 ```java
 {
   "yourID:CoolSilent": { // While you can separate different Json objects in 1 file with ID's,
@@ -21,13 +23,13 @@ Make your cards first! Then come back here and read through this.
 ```
 IF YOU ARE ADDING MULTIPLE ARCHETYPES, MAKE A UNIQUE JSON FILE FOR EACH ONE! When your archetype is loaded, *Every* single card ID in the json is loaded, even if they are separated with different objects/ID's!
 
-2. Create an archetype class that extends `abstractArchetype`. All you need to provide it is the Json file, and call super with it:
+2. Create an archetype class that extends `abstractArchetype`. Create an empty **public static** array list, and call super with it:
 ```java
-public class shivSilent extends abstractArchetype {
-    private static String archetypeFile = "archetypeAPIResources/localization/eng/archetypes/theSilent/shiv-Silent-Archetype.json";
+public class ShivSilent extends abstractArchetype {
+    public static ArrayList<String> shivSilentArchetypeFiles = new ArrayList<>();
 
-    public shivSilent() {
-        super(archetypeFile);
+    public ShivSilent() {
+        super(shivSilentArchetypeFiles);
     }
 }
 ```
