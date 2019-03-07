@@ -24,7 +24,9 @@ Also, the cards you made will still also appear while playing normally, without 
 ```
 IF YOU ARE ADDING MULTIPLE ARCHETYPES, MAKE A UNIQUE JSON FILE FOR EACH ONE! When your archetype is loaded, *Every* single card ID in the json is loaded, even if they are separated with different objects/ID's!
 
-2. Create an archetype class that extends `abstractArchetype`. Create an empty **public static** array list, and call super with it:
+2. Create a new `archetypeAPI` package, and make a new archetype class that extends `abstractArchetype` inside of it. 
+
+For that class, declare a new empty **public static** array list, and call super with it:
 ```java
 public class CoolSilent extends abstractArchetype {
     public static ArrayList<String> coolSilentArchetypeFiles = new ArrayList<>();
