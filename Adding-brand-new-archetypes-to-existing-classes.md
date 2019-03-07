@@ -1,11 +1,6 @@
 Adding brand new archetypes to existing classes couldn't be easier!
 
-#### Basic setup:
-1. Download this mod, add it (via the pom.xml) to your projects
-
-![](https://i.imgur.com/v1xOU4F.png) 
-
-2. Add it as a Maven dependency.
+1. Add it as a Maven dependency.
 
 #### Adding a new archetype:
 Assuming you have already made your cards (if not, make them first, it's probably easier to do this in one go) you will need to do 4 (technically 3) things:
