@@ -65,7 +65,7 @@ public class ShivSilentArchetypeSelectCard extends AbstractArchetypeCard {
 
     @Override
     public void archetypeEffect() { // This is the important necessary bit that adds your archetype.
-        ShivSilent shivSilent = new ShivSilent(); // Simply create a new instance of the archetype class you made in step 2.
+        CoolSilent coolSilent = new CoolSilent(); // Simply create a new instance of the archetype class you made in step 2.
     }
 
     @Override
@@ -90,9 +90,9 @@ Don't load this card with Basemod.AddCard (it shouldn't really be in the card li
 Instead, go to your main mod file and in `receivePostInitialize()` add your selection card to the appropriate pool:
 ```java
         if (Loader.isModLoaded("archetypeapi")) {
-            abstractArchetype.silentArchetypeSelectCards.addToTop(new BasicSilentArchetypeSelectCard().makeCopy());
-            abstractArchetype.ironcladArchetypeSelectCards.addToTop(new BasicSilentArchetypeSelectCard().makeCopy());
-            abstractArchetype.defectArchetypeSelectCards.addToTop(new BasicSilentArchetypeSelectCard().makeCopy());
+            abstractArchetype.silentArchetypeSelectCards.addToTop(new CoolSilentArchetypeSelectCard().makeCopy());
+            abstractArchetype.ironcladArchetypeSelectCards.addToTop(new CoolIroncladArchetypeSelectCard().makeCopy());
+            abstractArchetype.defectArchetypeSelectCards.addToTop(new CoolDefectArchetypeSelectCard().makeCopy());
         }
 ```
 
