@@ -20,12 +20,20 @@ All in all this means a couple of main things:
 3. You can add custom archetypes to your custom classes with ease, allowing for bigger but still tight card pools, and providing all the normal custom-selection functionality that the API provides if any players wishes to use it.
 
 
-## Getting Started (Basic Setup): 
+## Basic Setup: 
 
 1. Download the latest release of this mod via the Steam Workshop.
 
 2. Add it as a Maven dependency via your pom.xml
 
-![](https://i.imgur.com/v1xOU4F.png)
+```xml
+       <dependency>
+            <groupId>com.evacipated.cardcrawl.mod</groupId>
+            <artifactId>ArchetypeAPI</artifactId>
+            <version>1.0.0</version>
+            <scope>system</scope>
+            <systemPath>path/to/ArchetypeAPI.jar</systemPath>
+        </dependency>
+```
 
 Check the pages on the side to get started.
