@@ -1,6 +1,5 @@
 Adding brand new archetypes to existing classes couldn't be easier!
 
-1. Add it as a Maven dependency.
 
 #### Adding a new archetype:
 Assuming you have already made your cards (if not, make them first, it's probably easier to do this in one go) you will need to do 4 (technically 3) things:
