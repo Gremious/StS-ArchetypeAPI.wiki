@@ -1,5 +1,7 @@
 Welcome to the wiki for the Archetype-API mod for Slay the Spire.
-This is a mod that can do the following:
+This mod is used for adding your own custom archetypes to both existing and modded StS classes.
+This guide also expects you to have read the BaseMod mod/card creation documentation, as well as basic java knowledge.
+
 
 #### FOR PLAYERS:
 1. Allow the player to select _any_ character's archetype that they wish to see in the current run.
@@ -16,5 +18,14 @@ All in all this means a couple of main things:
 2. This API allows people to expand on existing archetypes in nice, organized way when adding additional poison cards to the poison archetype pool or extra shiv cards, etc. 
 
 3. You can add custom archetypes to your custom classes with ease, allowing for bigger but still tight card pools, and providing all the normal custom-selection functionality that the API provides if any players wishes to use it.
+
+
+## Getting Started (Basic Setup): 
+
+1. Download the latest release of this mod via the Steam Workshop.
+
+2. Add it as a Maven dependency via your pom.xml
+
+![](https://i.imgur.com/v1xOU4F.png)
 
 Check the pages on the side to get started.
