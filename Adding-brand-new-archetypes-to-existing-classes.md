@@ -1,6 +1,7 @@
 #### Adding a new archetype:
 Make your cards first! Then come back here and read through this.
-The cards you made will still also appear while playing normally, without ArchetypeAPI, if your mod's loaded. The API is an extension, not a necessity.
+
+Also, the cards you made will still also appear while playing normally, without ArchetypeAPI, if your mod's loaded. The API is an extension, not a necessity.
 
 
 1. In your resources folder, make a new directory called APIJsons. In there create an archetype Json file with the ID's of your cards. It should look something like this:
