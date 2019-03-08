@@ -1,30 +1,7 @@
 #### Adding a new archetype:
-Make your cards first! Then come back here and read through this.
+Complete the basic setup from the homepage, then:
 
-Also, the cards you made will still also appear while playing normally, without ArchetypeAPI, if your mod's loaded. The API is an extension, not a necessity.
-
-
-1. In your resources folder, make a new directory called APIJsons. In there create an archetype Json file with the ID's of your cards. It should look something like this:
-```java
-{
-  "yourID:CoolSilent": { // While you can separate different Json objects in 1 file with ID's,
-                         // the mod loads the *whole* file. So use different files for different archetypes.
-    "NAME": "Cool", //The name of the archetype. This, like the ID, isn't actually used/displayed anywhere, 
-                    //but is useful for keeping track of archetypes.
-    "CARD_IDS": [
-      "Blade Dance",        //These are the IDs of the cards that appear in your archetype
-      "Cloak And Dagger",   //Don't worry about adding the same card in 2 different archetypes.
-      "Infinite Blades",    //Duplicates are cleared before adding cards to the pool,
-      "Accuracy",           //So if you have a card that fits in 2 places - add it in both.
-      "Storm of Steel"
-    ]
-  }
-}
-}
-```
-IF YOU ARE ADDING MULTIPLE ARCHETYPES, MAKE A UNIQUE JSON FILE FOR EACH ONE! When your archetype is loaded, *Every* single card ID in the json is loaded, even if they are separated with different objects/ID's!
-
-2. Create a new `archetypeAPI` package, and make a new archetype class that extends `abstractArchetype` inside of it. 
+1. Create a new `archetypeAPI` package, and make a new archetype class that extends `abstractArchetype` inside of it. 
 
 For that class, declare a new empty **public static** array list, and call super with it:
 ```java
@@ -37,7 +14,7 @@ public class CoolSilent extends abstractArchetype {
 }
 ```
 
-3. You will need to create a selection card. This is for when your archetypes aren't automatically selected, but instead, the players chooses which ones to play with themselves.
+2. You will need to create a selection card. This is for when your archetypes aren't automatically selected, but instead, the players chooses which ones to play with themselves.
 To do this, create a class that extends `AbstractArchetypeCard`. It should look something like this:
 ```java
 
@@ -65,7 +42,7 @@ public class ShivSilentArchetypeSelectCard extends AbstractArchetypeCard {
 
     @Override
     public void archetypeEffect() { // This is the important necessary bit that adds your archetype.
-        CoolSilent coolSilent = new CoolSilent(); // Simply create a new instance of the archetype class you made in step 2.
+        CoolSilent coolSilent = new CoolSilent(); // Simply create a new instance of the archetype class you made in step 1.
     }
 
     @Override
@@ -85,7 +62,7 @@ https://github.com/Gremious/StS-ArchetypeAPI/blob/master/ArchetypeAPI/src/main/j
       
 The latter 2 tags aren't currently utilized, but exist for future-proofing.
 
-4. Finally, add your archetype selection cards!
+3. Finally, add your archetype selection cards!
 Don't load this card with Basemod.AddCard (it shouldn't really be in the card library).
 Instead, go to your main mod file and in `receivePostInitialize()` add your selection card to the appropriate pool:
 ```java
