@@ -14,7 +14,7 @@ public class CoolSilent extends abstractArchetype {
 }
 ```
 
-2. You will need to create a selection card. This is for when your archetypes aren't automatically selected, but instead, the players chooses which ones to play with themselves.
+2. You will need to create a selection card. 
 To do this, create a class that extends `AbstractArchetypeCard`. It should look something like this:
 ```java
 
