@@ -26,7 +26,7 @@ public class CoolModdedCharArchetypeSelectioCard extends AbstractArchetypeCard {
     private static final CardStrings cardStrings = CardCrawlGame.languagePack.getCardStrings(ID);
     public static final String NAME = cardStrings.NAME;
     public static final String DESCRIPTION = cardStrings.DESCRIPTION;
-    public static final String EXTENDED_DESCRIPTION[] = cardStrings.EXTENDED_DESCRIPTION;
+    public static final String[] EXTENDED_DESCRIPTION = cardStrings.EXTENDED_DESCRIPTION;
 
     public static final CardColor COLOR = // Your Character Card Color;
     public static final CardType TYPE = CardType.ATTACK;
@@ -69,7 +69,7 @@ and implement the required methods:
 ```java
     public static CardGroup theDefaultArchetypeSelectionCards = new CardGroup(CardGroup.CardGroupType.UNSPECIFIED);
 
-    public static in numberOfArchetypes;
+    public static int numberOfArchetypes;
 
     // . . . 
 
