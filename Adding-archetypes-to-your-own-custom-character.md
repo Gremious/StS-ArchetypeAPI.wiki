@@ -14,26 +14,26 @@ public class CoolArchetype extends abstractArchetype {
 }
 ```
 
-2. You will need to create a selection card. 
-To do this, create a class that extends `AbstractArchetypeCard`. It should look something like this:
+2. You will need to create a selection card for this archetype. 
+To do this, create a card class that extends `AbstractArchetypeCard`. It should look something like this:
 ```java
 
-public class ShivSilentArchetypeSelectCard extends AbstractArchetypeCard {
+public class CoolModdedCharArchetypeSelectioCard extends AbstractArchetypeCard {
     // == Basic String/Type Declaration ==
     
-    public static final String ID = "archetypeAPI:ShivSilentArchetypeSelectCard";
-    public static final String IMG = "archetypeAPIResources/images/cards/shiv.png";
+    public static final String ID = "myModID:coolModdedCharArchetypeSelectioCard";
+    public static final String IMG = "archetypeAPIResources/images/cards/YourImage.png";
     private static final CardStrings cardStrings = CardCrawlGame.languagePack.getCardStrings(ID);
     public static final String NAME = cardStrings.NAME;
     public static final String DESCRIPTION = cardStrings.DESCRIPTION;
     public static final String EXTENDED_DESCRIPTION[] = cardStrings.EXTENDED_DESCRIPTION;
 
-    public static final CardColor COLOR = CardColor.GREEN;
+    public static final CardColor COLOR = // Your Character Card Color;
     public static final CardType TYPE = CardType.ATTACK;
     
     // ==/ Basic String/Type Declaration /==
 
-    public ShivSilentArchetypeSelectCard() {
+    public CoolModdedCharArchetypeSelectioCard() {
         super(ID, NAME, IMG, DESCRIPTION, TYPE, COLOR);
         if (Loader.isModLoaded("archetypeapi")) { // Make sure to check for the API before adding a tag from it
              tags.add(SINGLE); // Explanation of tags is just below
@@ -42,7 +42,7 @@ public class ShivSilentArchetypeSelectCard extends AbstractArchetypeCard {
 
     @Override
     public void archetypeEffect() { // This is the important necessary bit that adds your archetype.
-        CoolSilent coolSilent = new CoolSilent(); // Simply create a new instance of the archetype class you made in step 1.
+        CoolArchetype coolArchetype = new CoolArchetype (); // Simply create a new instance of the archetype class you made in step 1.
     }
 
     @Override
@@ -82,16 +82,17 @@ and implement the required methods:
     } 
 }
 ```
-3. Finally, add your archetype selection cards!
+4. Finally, add your archetype selection cards!
 Don't load this card with Basemod.AddCard (it shouldn't really be in the card library).
 Instead, go to your main mod file and in `receivePostInitialize()` add your selection card to the appropriate pool:
 ```java
         if (Loader.isModLoaded("archetypeapi")) {
         
-        coolModdedCharArchetypeFiles.add("yourModResources/localization/eng/APIJsons/theSilent/cool-basic-Silent-Archetype-Expansion.json"); // First, we need to add the card list json to that empty array of card lists from step 1.
+        coolModdedCharArchetypeFiles.add("yourModResources/localization/eng/APIJsons/theSilent/cool-basic-Silent-Archetype-Expansion.json");
+    // First, we need to add the card list json to that empty array of card lists from step 1.
 
             // Secondly, we need to add our selection card to the appropriate pool of selection cards.
-            CustomPlayer.theDefaultArchetypeSelectionCards.addToTop(new CoolSilentArchetypeSelectCard().makeCopy());
+            CustomPlayer.theDefaultArchetypeSelectionCards.addToTop(new CoolModdedCharArchetypeSelectioCard().makeCopy());
         }
 ```
 
