@@ -65,6 +65,10 @@ Don't load this card with Basemod.AddCard (it shouldn't really be in the card li
 Instead, go to your main mod file and in `receivePostInitialize()` add your selection card to the appropriate pool:
 ```java
         if (Loader.isModLoaded("archetypeapi")) {
+        
+        coolSilentArchetypeFiles.add("yourModResources/localization/eng/APIJsons/theSilent/cool-basic-Silent-Archetype-Expansion.json"); // First, we need to add the card list json to that empty array of card lists from step 1.
+
+            // Secondly, we need to add our selection card to the appropriate pool of selection cards.
             abstractArchetype.silentArchetypeSelectCards.addToTop(new CoolSilentArchetypeSelectCard().makeCopy());
             abstractArchetype.ironcladArchetypeSelectCards.addToTop(new CoolIroncladArchetypeSelectCard().makeCopy());
             abstractArchetype.defectArchetypeSelectCards.addToTop(new CoolDefectArchetypeSelectCard().makeCopy());
