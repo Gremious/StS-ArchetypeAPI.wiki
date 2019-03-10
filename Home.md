@@ -59,5 +59,5 @@ Also, the cards you made will still also appear while playing normally, without 
 }
 ```
 IF YOU ARE ADDING MULTIPLE ARCHETYPES, MAKE A UNIQUE JSON FILE FOR EACH ONE! When your archetype is loaded, *Every* single card ID in the json is loaded, even if they are separated with different objects/ID's!
-
+Don't add starter/special rarity cards to the json. Any card added to this pool will be added to the reward pool, regardless of type/color/rarity.
 Check the pages on the side to get started.
