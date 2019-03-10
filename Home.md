@@ -32,7 +32,7 @@ Also, the cards you made will still also appear while playing normally, without 
 
 ```xml
        <dependency>
-            <groupId>com.evacipated.cardcrawl.mod</groupId>
+            <groupId>archetypeapi</groupId>
             <artifactId>ArchetypeAPI</artifactId>
             <version>1.0.0</version>
             <scope>system</scope>
