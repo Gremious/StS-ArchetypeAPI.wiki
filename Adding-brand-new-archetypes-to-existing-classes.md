@@ -56,9 +56,7 @@ public class ShivSilentArchetypeSelectCard extends AbstractArchetypeCard {
     }
 }
 ```
-TAGS: For explanations as to how to tag your cards correctly (Very Important!) please check:
-
-https://github.com/Gremious/StS-ArchetypeAPI/blob/master/ArchetypeAPI/src/main/java/archetypeAPI/patches/ArchetypeCardTags.java
+TAGS: For explanations as to how to tag your cards correctly (Very Important!) please check the `StS-ArchetypeAPI/src/main/java/archetypeAPI/patches/ArchetypeCardTags.java` file!!
       
 The latter 2 tags aren't currently utilized, but exist for future-proofing.
 
