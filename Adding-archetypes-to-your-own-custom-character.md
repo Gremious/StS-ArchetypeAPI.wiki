@@ -2,13 +2,73 @@ This guide assumes you have already created at least a barely fucntional custom 
 
 After you complete the basic setup in the home page:
 
-In your character class, implement the `customCharacterArchetype` interface
+1. Create a new `archetypeAPI` package, and make a new archetype class that extends `abstractArchetype` inside of it. 
+For that class, declare a new empty **public static** array list, and call super with it:
+```java
+public class CoolArchetype extends abstractArchetype {
+    public static ArrayList<String> coolModdedCharArchetypeFiles = new ArrayList<>();
+
+    public CoolArchetype() {
+        super(coolModdedCharArchetypeFiles );
+    }
+}
+```
+
+2. You will need to create a selection card. 
+To do this, create a class that extends `AbstractArchetypeCard`. It should look something like this:
+```java
+
+public class ShivSilentArchetypeSelectCard extends AbstractArchetypeCard {
+    // == Basic String/Type Declaration ==
+    
+    public static final String ID = "archetypeAPI:ShivSilentArchetypeSelectCard";
+    public static final String IMG = "archetypeAPIResources/images/cards/shiv.png";
+    private static final CardStrings cardStrings = CardCrawlGame.languagePack.getCardStrings(ID);
+    public static final String NAME = cardStrings.NAME;
+    public static final String DESCRIPTION = cardStrings.DESCRIPTION;
+    public static final String EXTENDED_DESCRIPTION[] = cardStrings.EXTENDED_DESCRIPTION;
+
+    public static final CardColor COLOR = CardColor.GREEN;
+    public static final CardType TYPE = CardType.ATTACK;
+    
+    // ==/ Basic String/Type Declaration /==
+
+    public ShivSilentArchetypeSelectCard() {
+        super(ID, NAME, IMG, DESCRIPTION, TYPE, COLOR);
+        if (Loader.isModLoaded("archetypeapi")) { // Make sure to check for the API before adding a tag from it
+             tags.add(SINGLE); // Explanation of tags is just below
+        }
+    }
+
+    @Override
+    public void archetypeEffect() { // This is the important necessary bit that adds your archetype.
+        CoolSilent coolSilent = new CoolSilent(); // Simply create a new instance of the archetype class you made in step 1.
+    }
+
+    @Override
+    public String getTooltipName() {     // The Abstract archetype card sets a custom tooltip by default.
+        return EXTENDED_DESCRIPTION[0];  // You can override that directly if you want multiple ones, or, 
+    }                                    // or simply pass the name and description in these two methods.
+                                         // You can also return null and it will set a default description.
+    @Override
+    public String getTooltipDesc() {
+        return EXTENDED_DESCRIPTION[1];
+    }
+}
+```
+TAGS: For explanations as to how to tag your cards correctly (Very Important!) please check the `StS-ArchetypeAPI/src/main/java/archetypeAPI/patches/ArchetypeCardTags.java` file!!
+      
+The latter 2 tags aren't currently utilized, but exist for future-proofing.
+
+
+3. In your character class, implement the `customCharacterArchetype` interface
 ```java
 public class TheDefault extends CustomPlayer implements customCharacterArchetype
 ```
 and implement the required methods:
 ```java
     public static CardGroup theDefaultArchetypeSelectionCards = new CardGroup(CardGroup.CardGroupType.UNSPECIFIED);
+
     public static in numberOfArchetypes;
 
     // . . . 
@@ -22,6 +82,17 @@ and implement the required methods:
     } 
 }
 ```
+3. Finally, add your archetype selection cards!
+Don't load this card with Basemod.AddCard (it shouldn't really be in the card library).
+Instead, go to your main mod file and in `receivePostInitialize()` add your selection card to the appropriate pool:
+```java
+        if (Loader.isModLoaded("archetypeapi")) {
+        
+        coolModdedCharArchetypeFiles.add("yourModResources/localization/eng/APIJsons/theSilent/cool-basic-Silent-Archetype-Expansion.json"); // First, we need to add the card list json to that empty array of card lists from step 1.
 
-Following that, go to the [Adding brand new archetypes to existing classes](https://github.com/Gremious/StS-ArchetypeAPI/wiki/Adding-brand-new-archetypes-to-existing-classes) page and follow that guide.
-On the final step, instead of adding the archetype selection cards to the pre-existing card pools (i.e. `silentArchetypeSelectCards` or `ironcladArchetypeSelectCards`) add them to your character's one (the one you created in the step above i.e. `theDefaultArchetypeSelectionCards `)
+            // Secondly, we need to add our selection card to the appropriate pool of selection cards.
+            CustomPlayer.theDefaultArchetypeSelectionCards.addToTop(new CoolSilentArchetypeSelectCard().makeCopy());
+        }
+```
+
+You are done! You should be able to see and select your archetype, or roll it from a random one so long as you tagged the card correctly!
