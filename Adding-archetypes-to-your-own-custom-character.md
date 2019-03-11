@@ -1,6 +1,6 @@
 This guide assumes you have already created at least a barely fucntional custom character or understand how they are created.
 
-Keep in mind that currently, setting up custom archetypes for a custom character requires a **Hard MTS Dependency** as it expects you to implement an interface from the API.
+Keep in mind that **currently**, setting up custom archetypes for a custom character requires a **Hard MTS Dependency** as it expects you to implement an interface from the API. This will be removed in the future.
 
 After you complete the basic setup in the home page:
 
