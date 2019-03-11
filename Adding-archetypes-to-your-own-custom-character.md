@@ -60,6 +60,7 @@ TAGS: For explanations as to how to tag your cards correctly (Very Important!) p
       
 The latter 2 tags aren't currently utilized, but exist for future-proofing.
 
+YOU NEED TO HAVE AT LEAST 1 CARD TAGGED BASIC (i.e. non-archetype/default cards)!
 
 3. In your character class, implement the `customCharacterArchetype` interface
 ```java
