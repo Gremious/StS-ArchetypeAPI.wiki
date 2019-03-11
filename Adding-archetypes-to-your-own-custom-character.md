@@ -1,5 +1,7 @@
 This guide assumes you have already created at least a barely fucntional custom character or understand how they are created.
 
+Keep in mind that currently, setting up custom archetypes for a custom character requires a **Hard MTS Dependency** as it expects you to implement an interface from the API.
+
 After you complete the basic setup in the home page:
 
 1. Create a new `archetypeAPI` package, and make a new archetype class that extends `abstractArchetype` inside of it. 
