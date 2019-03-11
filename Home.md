@@ -62,4 +62,6 @@ IF YOU ARE ADDING MULTIPLE ARCHETYPES, MAKE A UNIQUE JSON FILE FOR EACH ONE! Whe
 
 Don't add starter/special rarity cards to the json. Any card added to this file will be added to the reward pool, regardless of type/color/rarity. (This does also mean you can create cool cross-color/curse+ mixes)
 
+In the future, a second way to add archetypes (via CardGroups i.e. just adding them to a group in code) will be added. For now, a billion jsons will have to do.
+
 Check the pages on the side to get started.
