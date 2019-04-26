@@ -17,7 +17,7 @@ The file patch being the **directory** where you put the json's, not any actual 
 
 
 ***
-### Json with comments. Uncommented verstion for copy-pasting added below.
+### Commented. Uncommented verstion for copy-pasting added below.
 ```java
 {
   "CHARACTER": "THE_SILENT", // The character enum for the class you're adding this archetype to.
@@ -44,7 +44,7 @@ The file patch being the **directory** where you put the json's, not any actual 
 }
 ```
 
-## Uncommented Json
+### Uncommented Json
 ```
 {
   "CHARACTER": "THE_SILENT",
