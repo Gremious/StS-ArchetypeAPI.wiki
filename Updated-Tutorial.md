@@ -1,4 +1,4 @@
-```json
+```
 {
   "CHARACTER": "THE_SILENT", - The character enum for the class you're adding this archetype to.
   "NAME": "Cool Archetype",  - The name of the archetype.
