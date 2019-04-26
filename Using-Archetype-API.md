@@ -65,7 +65,8 @@ The file patch being the **directory** where you put all the json's, not any act
   "CHARACTER": "THE_SILENT", // The character enum for the class you're adding this archetype to.
   "NAME": "Cool Archetype",  // The name of the archetype.
   "CARD_TYPE": "SKILL", // The selection cards' type.
-  "IMG": "lotusMarksResources/images/cards/Mark.png", // The selection cards' image.
+  "IMG": "myModResources/images/cards/Card.png", // The selection cards' image.
+  //  if you wish to use basegame images, put, for exmaple, "green/skill/adrenaline",
   "TAGS": [
     "SINGLE" // The tags of this archetype. VERY IMPORTANT. All of them are detailed below as well as in the tag patch.
   ],
@@ -93,7 +94,7 @@ The file patch being the **directory** where you put all the json's, not any act
   "CHARACTER": "THE_SILENT",
   "NAME": "Cool Archetype",
   "CARD_TYPE": "SKILL",
-  "IMG": "lotusMarksResources/images/cards/Mark.png",
+  "IMG": "myModResources/images/cards/Card.png", 
   "TAGS": [
     "SINGLE"
   ],
