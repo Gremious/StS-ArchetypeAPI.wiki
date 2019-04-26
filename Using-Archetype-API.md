@@ -46,7 +46,7 @@ The file patch being the **directory** where you put all the json's, not any act
 
 (the `/` at the end if important btw)
 
-You are done!
+5. You are done!
 
 ***
 ### "Commented" json. Uncommented verstion for copy-pasting added below.
