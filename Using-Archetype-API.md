@@ -7,7 +7,7 @@
             loadArchetypes("yourModResources/localization/eng/ArchetypeAPIJsons");
         }
 ```
-The file patch being the **directory** where you put the json's, not any actual individual json file.
+The file patch being the **directory** where you put all the json's, not any actual individual json file.
 
 4. Done.
 
@@ -25,17 +25,27 @@ The file patch being the **directory** where you put the json's, not any actual 
             <artifactId>ArchetypeAPI</artifactId>
             <version>2.0.0</version>
             <scope>system</scope>
-            <systemPath>path/to/ArchetypeAPI.jar</systemPath>
+            <systemPath>steam/steamapps/workshop/content/path/to/ArchetypeAPI.jar</systemPath>
         </dependency>
 ```
-3. Make 
+3. Make json file with your card ID's as detailed in the exmaple JSON bellow.
 
-IF YOU ARE ADDING MULTIPLE ARCHETYPES, MAKE A UNIQUE JSON FILE FOR EACH ONE! When your archetype is loaded, *Every* single card ID in the json is loaded, even if they are separated with different objects/ID's!
+If you are adding multiple archetypes, make a unique JSON file for each one.
 
 Don't add starter/special rarity cards to the json. Any card added to this file will be added to the reward pool, regardless of type/color/rarity. (This does also mean you can create cool cross-color/curse+ mixes)
 
+4. In the recievePostInitialize() in your class with spireInitialiser add the following line of code.
+```java
+        if (Loader.isModLoaded("archetypeapi")) {
+            loadArchetypes("yourModResources/localization/eng/ArchetypeAPIJsons");
+        }
+```
+The file patch being the **directory** where you put all the json's, not any actual individual json file.
+
+You are done!
+
 ***
-### Commented. Uncommented verstion for copy-pasting added below.
+### Commented json. Uncommented verstion for copy-pasting added below.
 ```java
 {
   "CHARACTER": "THE_SILENT", // The character enum for the class you're adding this archetype to.
