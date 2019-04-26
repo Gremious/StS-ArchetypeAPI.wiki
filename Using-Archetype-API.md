@@ -4,7 +4,7 @@
 3. In the recievePostInitialize() of your mod add the following line of code.
 ```java
         if (Loader.isModLoaded("archetypeapi")) {
-            characterCardNums.putIfAbsent(TheDefault.Enums.THE_DEFAULT, 72); // Necessary for custom characters only
+            characterCardNums.putIfAbsent(TheDefault.Enums.THE_DEFAULT, 71); // Necessary for custom characters only
             loadArchetypes("yourModResources/localization/eng/ArchetypeAPIJsons/");
         }
 ```
@@ -40,6 +40,15 @@ Don't add starter/special rarity cards to the json. Any card added to this file 
 4. In the `recievePostInitialize()` in your class with spireInitialiser add the following line of code.
 ```java
         if (Loader.isModLoaded("archetypeapi")) {
+            characterCardNums.putIfAbsent(TheDefault.Enums.THE_DEFAULT, 71);
+            // Necessary for custom characters only
+            // It takes your character (enum) and the amount of cards you want to load as a base.
+            // For example, if you have 150 cards but want every run to have ~75, put 75
+            // If you skip this line it'll default to the max amount of cards your mod has.
+            // ONLY FOR CUSTOM CHARACTERS. Don't override the Ironclad/Defect/Silent - I already set those.
+            // Keep in mind that's it's not actually "75" cards usally, as starter cards don't count.
+            // (Silent and defect is 71, Ironclad is 72)
+
             loadArchetypes("yourModResources/localization/eng/ArchetypeAPIJsons/");
         }
 ```
