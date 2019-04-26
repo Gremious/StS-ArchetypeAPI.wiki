@@ -1,4 +1,4 @@
-Short Version:
+## Short Version:
 1. Make a json in the template listed below. 
 2. Add archetypeapi as a maven dependency.
 3. In the recievePostInitialize() of your mod add the following line of code.
@@ -8,8 +8,10 @@ Short Version:
         }
 ```
 The file patch being the **directory** where you put the json's, not any actual individual json file.
+
 4. Done.
 
+***
 
 ### Json with comments. Uncommented verstion for copy-pasting added below.
 ```
