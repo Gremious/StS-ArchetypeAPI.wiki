@@ -4,11 +4,11 @@
 3. In the recievePostInitialize() of your mod add the following line of code.
 ```java
         if (Loader.isModLoaded("archetypeapi")) {
-            loadArchetypes("yourModResources/localization/eng/ArchetypeAPIJsons");
+            loadArchetypes("yourModResources/localization/eng/ArchetypeAPIJsons/");
         }
 ```
 The file patch being the **directory** where you put all the json's, not any actual individual json file.
-
+(the `/` at the end if important btw)
 4. Done.
 
 ***
@@ -45,7 +45,7 @@ The file patch being the **directory** where you put all the json's, not any act
 You are done!
 
 ***
-### Commented json. Uncommented verstion for copy-pasting added below.
+### "Commented" json. Uncommented verstion for copy-pasting added below.
 ```java
 {
   "CHARACTER": "THE_SILENT", // The character enum for the class you're adding this archetype to.
