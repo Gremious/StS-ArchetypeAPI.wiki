@@ -61,14 +61,15 @@ The file patch being the **directory** where you put all the json's, not any act
   ],
   "FEATURES": [ 
    // The selection card has a tooltip that shows a couple of card names (usually 3, 1 of each rarity). Add them here.
-    "lotusMarks:Mark",
-    "lotusMarks:LotusChain",
-    "lotusMarks:SkilledExecution"
+    "myModID:CardOfThisArchetype1",
+    "myModID:CardOfThisArchetype3",
+    "myModID:CardOfThisArchetype4",
   ],
   "CARD_IDS": [ // The ID's of your cards!
     "myModID:CardOfThisArchetype1",
     "myModID:CardOfThisArchetype2",
-    "myModID:CardOfThisArchetype3"
+    "myModID:CardOfThisArchetype3",
+    "myModID:CardOfThisArchetype4"
     .
     .
     .
@@ -87,14 +88,15 @@ The file patch being the **directory** where you put all the json's, not any act
     "SINGLE"
   ],
   "FEATURES": [
-    "lotusMarks:Mark",
-    "lotusMarks:LotusChain",
-    "lotusMarks:SkilledExecution"
+    "myModID:CardOfThisArchetype1",
+    "myModID:CardOfThisArchetype3",
+    "myModID:CardOfThisArchetype4",
   ],
-  "CARD_IDS": [ - The ID's of your cards!
+  "CARD_IDS": [
     "myModID:CardOfThisArchetype1",
     "myModID:CardOfThisArchetype2",
-    "myModID:CardOfThisArchetype3"
+    "myModID:CardOfThisArchetype3",
+    "myModID:CardOfThisArchetype4"
   ]
 }
 ```
