@@ -8,7 +8,7 @@
             loadArchetypes("yourModResources/localization/eng/ArchetypeAPIJsons/");
         }
 ```
-The file patch being the **directory** where you put all the json's, not any actual individual json file.
+The file path being the **directory** where you put all the json's, not any actual individual json file.
 
 (the `/` at the end if important btw)
 
@@ -52,7 +52,7 @@ Don't add starter/special rarity cards to the json. Any card added to this file 
             loadArchetypes("yourModResources/localization/eng/ArchetypeAPIJsons/");
         }
 ```
-The file patch being the **directory** where you put all the json's, not any actual individual json file.
+The file path being the **directory** where you put all the json's, not any actual individual json file.
 
 (the `/` at the end if important btw)
 
