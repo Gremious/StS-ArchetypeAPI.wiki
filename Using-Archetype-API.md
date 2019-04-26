@@ -8,6 +8,7 @@
         }
 ```
 The file patch being the **directory** where you put all the json's, not any actual individual json file.
+
 (the `/` at the end if important btw)
 4. Done.
 
