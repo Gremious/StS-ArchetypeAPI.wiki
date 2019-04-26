@@ -4,7 +4,7 @@
 3. In the recievePostInitialize() of your mod add the following line of code.
 ```java
         if (Loader.isModLoaded("archetypeapi")) {
-            characterCardNums.putIfAbsent(TheDefault.Enums.THE_DEFAULT 72); // Necessary for custom characters only
+            characterCardNums.putIfAbsent(TheDefault.Enums.THE_DEFAULT, 72); // Necessary for custom characters only
             loadArchetypes("yourModResources/localization/eng/ArchetypeAPIJsons/");
         }
 ```
