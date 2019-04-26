@@ -39,10 +39,12 @@ Don't add starter/special rarity cards to the json. Any card added to this file 
 4. In the `recievePostInitialize()` in your class with spireInitialiser add the following line of code.
 ```java
         if (Loader.isModLoaded("archetypeapi")) {
-            loadArchetypes("yourModResources/localization/eng/ArchetypeAPIJsons");
+            loadArchetypes("yourModResources/localization/eng/ArchetypeAPIJsons/");
         }
 ```
 The file patch being the **directory** where you put all the json's, not any actual individual json file.
+
+(the `/` at the end if important btw)
 
 You are done!
 
