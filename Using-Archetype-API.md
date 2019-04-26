@@ -34,7 +34,7 @@ If you are adding multiple archetypes, make a unique JSON file for each one.
 
 Don't add starter/special rarity cards to the json. Any card added to this file will be added to the reward pool, regardless of type/color/rarity. (This does also mean you can create cool cross-color/curse+ mixes)
 
-4. In the recievePostInitialize() in your class with spireInitialiser add the following line of code.
+4. In the `recievePostInitialize()` in your class with spireInitialiser add the following line of code.
 ```java
         if (Loader.isModLoaded("archetypeapi")) {
             loadArchetypes("yourModResources/localization/eng/ArchetypeAPIJsons");
