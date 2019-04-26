@@ -15,6 +15,24 @@ The file patch being the **directory** where you put the json's, not any actual 
 
 ## Detailed version
 
+1. Download the latest release of this mod via the Steam Workshop.
+
+2. Add it as a Maven dependency via your pom.xml like so:
+
+```xml
+       <dependency>
+            <groupId>archetypeapi</groupId>
+            <artifactId>ArchetypeAPI</artifactId>
+            <version>2.0.0</version>
+            <scope>system</scope>
+            <systemPath>path/to/ArchetypeAPI.jar</systemPath>
+        </dependency>
+```
+3. Make 
+
+IF YOU ARE ADDING MULTIPLE ARCHETYPES, MAKE A UNIQUE JSON FILE FOR EACH ONE! When your archetype is loaded, *Every* single card ID in the json is loaded, even if they are separated with different objects/ID's!
+
+Don't add starter/special rarity cards to the json. Any card added to this file will be added to the reward pool, regardless of type/color/rarity. (This does also mean you can create cool cross-color/curse+ mixes)
 
 ***
 ### Commented. Uncommented verstion for copy-pasting added below.
