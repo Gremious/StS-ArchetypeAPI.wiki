@@ -1,7 +1,8 @@
 Welcome to the wiki for the Archetype-API mod for Slay the Spire.
 This mod is used for adding your own custom archetypes to both existing and modded StS classes.
 This guide also expects you to have read the BaseMod mod/card creation documentation, as well as basic java knowledge.
-Version 2.0 is now with 100% less hard dependencies!
+
+Now with 100% less hard dependencies!
 
 #### FOR PLAYERS:
 1. Allow the player to select _any_ character's archetype that they wish to see in the current run.
