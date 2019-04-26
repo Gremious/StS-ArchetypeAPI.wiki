@@ -10,6 +10,8 @@ Short Version:
 The file patch being the **directory** where you put the json's, not any actual individual json file.
 4. Done.
 
+
+### Json with comments. Uncommented verstion for copy-pasting added below.
 ```
 {
   "CHARACTER": "THE_SILENT", - The character enum for the class you're adding this archetype to.
@@ -31,6 +33,29 @@ The file patch being the **directory** where you put the json's, not any actual 
     .
     .
     .
+  ]
+}
+```
+
+## Uncommented Json
+```
+{
+  "CHARACTER": "THE_SILENT",
+  "NAME": "Cool Archetype",
+  "CARD_TYPE": "SKILL",
+  "IMG": "lotusMarksResources/images/cards/Mark.png",
+  "TAGS": [
+    "SINGLE"
+  ],
+  "FEATURES": [
+    "lotusMarks:Mark",
+    "lotusMarks:LotusChain",
+    "lotusMarks:SkilledExecution"
+  ],
+  "CARD_IDS": [ - The ID's of your cards!
+    "myModID:CardOfThisArchetype1",
+    "myModID:CardOfThisArchetype2",
+    "myModID:CardOfThisArchetype3"
   ]
 }
 ```
