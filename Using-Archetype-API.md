@@ -106,7 +106,7 @@ The file path being the **directory** where you put all the json's, not any actu
 {
   "CHARACTER": "THE_SILENT",
   "NAME": "Cool Archetype",
-  "ARCHETYPE_NAME": "Shiv", 
+  "ARCHETYPE_NAME": "Unique", 
   "CARD_TYPE": "SKILL",
   "IMG": "myModResources/images/cards/Card.png", 
   "TAGS": [
