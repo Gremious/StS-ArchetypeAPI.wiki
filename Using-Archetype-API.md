@@ -71,7 +71,7 @@ The file path being the **directory** where you put all the json's, not any actu
   "CHARACTER": "THE_SILENT", // The character enum for the class you're adding this archetype to.
   "NAME": "Cool Poison Expac",  // The name of the archetype as shown on the selection card.
   "ARCHETYPE_NAME": "Poison", // The name of the basegame archetype you are expanding. 
-  // If making a a brand new one, put your own unique name in here.
+  // If making a brand new one, put your own unique name in here.
   // Other mods can put that name to expand *your* archetype too.
   // When rolled randomly, ones with the same names include each-other.
   // You can check the json names of the base classes in the resource fodler of this mod to find the correct names.
