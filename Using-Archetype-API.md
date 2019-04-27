@@ -69,7 +69,12 @@ The file path being the **directory** where you put all the json's, not any actu
 ```java
 {
   "CHARACTER": "THE_SILENT", // The character enum for the class you're adding this archetype to.
-  "NAME": "Cool Archetype",  // The name of the archetype.
+  "NAME": "Cool Poison Expac",  // The name of the archetype as shown on the selection card.
+  "ARCHETYPE_NAME": "Poison", // The name of the basegame archetype you are expanding. 
+  // If making a a brand new one, put your own unique name in here.
+  // Other mods can put that name to expand *your* archetype too.
+  // When rolled randomly, ones with the same names include each-other.
+  // You can check the json names of the base classes in the resource fodler of this mod to find the correct names.
   "CARD_TYPE": "SKILL", // The selection cards' type.
   "IMG": "myModResources/images/cards/Card.png", // The selection cards' image.
   //  if you wish to use basegame images, put, for exmaple, "green/skill/adrenaline",
@@ -99,6 +104,7 @@ The file path being the **directory** where you put all the json's, not any actu
 {
   "CHARACTER": "THE_SILENT",
   "NAME": "Cool Archetype",
+  "ARCHETYPE_NAME": "Shiv", 
   "CARD_TYPE": "SKILL",
   "IMG": "myModResources/images/cards/Card.png", 
   "TAGS": [
