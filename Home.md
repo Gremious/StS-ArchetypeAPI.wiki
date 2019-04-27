@@ -1,3 +1,5 @@
+For the moment, the wiki is detailing how to use archetype API 2.0, but 2.0 has not been released yet. It will be soon however. 
+
 Welcome to the wiki for the Archetype-API mod for Slay the Spire.
 This mod is used for adding your own custom archetypes to both existing and modded StS classes.
 This guide also expects you to have read the BaseMod mod/card creation documentation, as well as basic java knowledge.
