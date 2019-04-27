@@ -37,6 +37,10 @@ If you are adding multiple archetypes, make a unique JSON file for each one.
 
 Don't add starter/special rarity cards to the json. Any card added to this file will be added to the reward pool, regardless of type/color/rarity. (This does also mean you can create cool cross-color/curse+ mixes)
 
+If you have a card that fits in multiple ones (for example, "add 1 shiv to your hand and apply 5 poison") - put it in both Shiv and Poison archetypes. Duplicates are cleared so you can put the same card in as many places as you want.
+
+Also, (at least for now) if you are adding cards to an existing archetype like "Poison" name it something that differentiate your mod from others/the base game poison class. For exmaple "My Cool Mod's Poison".
+
 4. In the `recievePostInitialize()` in your class with spireInitialiser add the following line of code.
 ```java
         if (Loader.isModLoaded("archetypeapi")) {
@@ -148,6 +152,9 @@ public class ArchetypeCardTags {
     public static AbstractCard.CardTags CUSTOM_MIX;
     // For exmaple, an option card that says "Poison + Discard" and adds a specific selection of only cards in those archetypes to a run.
     // Or maybe "Nothing but Claw and Double-tap."
+    // This is NOT a tag for archetypes of cards that do, for example, Poison and Discard both. 
+    // This is for fun custom mixes of cards taht should not show up when randomly drafting archetypes
+    // but should show when players choose to select it.
 
     @SpireEnum
     public static AbstractCard.CardTags OPTION;
