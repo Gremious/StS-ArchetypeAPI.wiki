@@ -132,15 +132,16 @@ The file path being the **directory** where you put all the json's, not any actu
 ### Card Tags
 ```java
 public class ArchetypeCardTags {
+    // Though these are card tags, you don't actually put them on any card yourself. These are put in your jsons.
+
     @SpireEnum
     public static AbstractCard.CardTags BASIC; // IMPORTANT!!!
-    // For custom characters, this is the tag for the archetype selection card of the non-archetype cards,
+    // For custom characters, this is the tag for the pool of non-archetype cards,
     // or, cards you want always included.
     // THE ARCHETYPE TAGGED WITH THIS WILL *ALWAYS* BE ADDED TO THE CARDPOOL WHEN ROLLED RANDOMLY.
     // YOU MUST HAVE AT LEAST 1 ARCHETYPE CARD TAGGED WITH THIS FOR A CUSTOM CHARACTER!
-    // This is also to make sure you load at least a minimal number of cards rather than generating random ones and for a
-    // smoother playing experience.
-    // A mod option to disable "Always Basic" will be added in the future.
+    // This is also to make sure you load at least a minimal number of cards and for smoother playing.
+    // If a player selects too little cards manually, card from here will be randomly chosen to fill the gaps.
 
     @SpireEnum
     public static AbstractCard.CardTags SINGLE; // IMPORTANT!!!
@@ -151,13 +152,12 @@ public class ArchetypeCardTags {
     // Just having the same name is enough.
 
     // This is to prevent OPTIONS/MIXES from being randomly selected in place of an actual archetype:
-    // A mod option to enable custom mixes will be added in the future.
 
     @SpireEnum
     public static AbstractCard.CardTags INCLUDE_SUPPORT;
     // If you are adding *new* orb archetypes, tag them with this. This API checks for this tag to know
-    // whether or not it can add the "Orb Support" archetype to the pool. That archetype would not be added if you don't
-    // roll any orbs.
+    // whether or not it can add the "Orb Support" archetype to the pool.
+    // That archetype would not be added if you don't roll any orbs.
 
     @SpireEnum
     public static AbstractCard.CardTags SUPPORT;
@@ -168,10 +168,9 @@ public class ArchetypeCardTags {
     @SpireEnum
     public static AbstractCard.CardTags CUSTOM_MIX;
     // For exmaple, an option card that says "Poison + Discard" and adds a specific selection of only cards in those archetypes to a run.
-    // Or maybe "Nothing but Claw and Double-tap."
-    // This is NOT a tag for archetypes of cards that do, for example, Poison and Discard both. 
-    // This is for fun custom mixes of cards taht should not show up when randomly drafting archetypes
-    // but should show when players choose to select it.
+    // Or maybe "Nothing but Claw and Double-tap.". Or "Strenght ironclad + Shiv silent".
+    // This is for fun custom mixes of cards that should not show up when randomly drafting archetypes
+    // but should show if players choose to select it.
 
     @SpireEnum
     public static AbstractCard.CardTags OPTION;
@@ -181,4 +180,4 @@ public class ArchetypeCardTags {
     // The latter 2 tags aren't currently utilized, but exist for future-proofing.
 
 }
-````
+```
