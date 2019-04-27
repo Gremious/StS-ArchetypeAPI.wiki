@@ -40,9 +40,12 @@ Don't add starter/special rarity cards to the json. Any card added to this file 
 
 If you have a card that fits in multiple ones (for example, "add 1 shiv to your hand and apply 5 poison") - put it in both Shiv and Poison archetypes. Duplicates are cleared so you can put the same card in as many places as you want.
 
-If you are adding cards to an existing archetype like "Poison" name it something that differentiate your mod from others/the base game poison class. For exmaple "My Cool Mod's Poison".
+If you are adding cards to an existing archetype like "Poison", name it something that differentiate your mod from others/the base game poison class. For exmaple "My Cool Mod's Poison". On the other hand, for the "ARCHETYPE_NAME", set it to the same one arch API uses - "Poison". That way, when a player rolls the basegame poison, yours will be added too. 
 
-If you are adding extra non-archetype specific (basic) cards to existing classes, tag that archetype as BASIC so that those cards always get loaded with the basic archetype.
+You can check the json names of the base classes in the resource folder of this mod to find the correct names. This is in `/src/main/resources/archetypeAPIResources/localization/eng/archetypes/`
+
+
+If you're expanding the bsaegame archetypes, don't add the SINGLE tag.
 
 4. In the `recievePostInitialize()` in your class with spireInitialiser add the following line of code.
 ```java
