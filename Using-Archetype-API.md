@@ -4,7 +4,8 @@
 3. In the recievePostInitialize() of your mod add the following line of code.
 ```java
         if (Loader.isModLoaded("archetypeapi")) {
-            setCharacterDefaultNumOfCards(TheDefault.Enums.THE_DEFAULT, 71); // Necessary for custom characters only
+            // The first line is for custom characters only:
+            setCharacterDefaultNumOfCards(TheDefault.Enums.THE_DEFAULT, 71); 
             loadArchetypes("yourModResources/localization/eng/ArchetypeAPIJsons/");
         }
 ```
