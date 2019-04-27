@@ -80,7 +80,8 @@ The file path being the **directory** where you put all the json's, not any actu
   "IMG": "myModResources/images/cards/Card.png", // The selection cards' image.
   //  if you wish to use basegame images, put, for exmaple, "green/skill/adrenaline",
   "TAGS": [
-    "SINGLE" // The tags of this archetype. VERY IMPORTANT. All of them are detailed below as well as in the tag patch. DO NOT ADD SINGLE TAG IF EXPANDING BASE-GAME ARCHETYPES. Just having the same name is enough.
+    "SINGLE" // The tags of this archetype. VERY IMPORTANT. All of them are detailed below as well as in the tag patch. 
+  // DO NOT ADD SINGLE TAG IF EXPANDING BASE-GAME ARCHETYPES. Just having the same name is enough.
   ],
   "FEATURES": [ 
    // The selection card has a tooltip that shows a couple of card names (usually 3, 1 of each rarity). Add them here.
