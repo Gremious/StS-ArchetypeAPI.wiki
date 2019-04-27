@@ -41,7 +41,7 @@ If you have a card that fits in multiple ones (for example, "add 1 shiv to your 
 
 If you are adding cards to an existing archetype like "Poison" name it something that differentiate your mod from others/the base game poison class. For exmaple "My Cool Mod's Poison".
 
-If you are adding extra non-archetype specific (basic) cards to existing classes, you can tag that archetype as BASIC and those cards will always be loaded with the basic archetype.
+If you are adding extra non-archetype specific (basic) cards to existing classes, tag that archetype as BASIC so that those cards always get loaded with the basic archetype.
 
 4. In the `recievePostInitialize()` in your class with spireInitialiser add the following line of code.
 ```java
