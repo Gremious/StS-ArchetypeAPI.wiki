@@ -11,7 +11,7 @@ Now with 100% less hard dependencies!
 For example, if you wanted to only see "Non-archetype cards, poison cards and shiv cards" this Silent run and nothing else, you can do that. This also works for custom characters that implement this API.
 
 2. If the player doesn't wish to manually select card Archetypes, (which is also disabled by default in the mod options), they can just let the game grab every archetype that the class has.
-If they have any modded ones, it **only goes up to the amount of archetypes the class originally has**. What this means is, if a player has mods installed that add any archetypes, every run will have a different handful selection of them, **preventing the card reward pool from being diluted**.
+If they have any modded ones, it **only goes up to approximately the amount of cards the class originally has**. What this means is, if a player has mods installed that add any archetypes, every run will have a different handful selection of them, **preventing the card reward pool from being diluted**.
 
 #### FOR MODDERS:
 All in all this means a couple of main things:
