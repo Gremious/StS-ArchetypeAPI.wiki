@@ -75,11 +75,12 @@ The file path being the **directory** where you put all the json's, not any actu
   // Other mods can put that name to expand *your* archetype too.
   // When rolled randomly, ones with the same names include each-other.
   // You can check the json names of the base classes in the resource fodler of this mod to find the correct names.
+  // DO NOT ADD SINGLE TAG IF EXPANDING BASE-GAME ARCHETYPES. Just having the same name is enough.
   "CARD_TYPE": "SKILL", // The selection cards' type.
   "IMG": "myModResources/images/cards/Card.png", // The selection cards' image.
   //  if you wish to use basegame images, put, for exmaple, "green/skill/adrenaline",
   "TAGS": [
-    "SINGLE" // The tags of this archetype. VERY IMPORTANT. All of them are detailed below as well as in the tag patch.
+    "SINGLE" // The tags of this archetype. VERY IMPORTANT. All of them are detailed below as well as in the tag patch. DO NOT ADD SINGLE TAG IF EXPANDING BASE-GAME ARCHETYPES. Just having the same name is enough.
   ],
   "FEATURES": [ 
    // The selection card has a tooltip that shows a couple of card names (usually 3, 1 of each rarity). Add them here.
@@ -138,9 +139,12 @@ public class ArchetypeCardTags {
 
     @SpireEnum
     public static AbstractCard.CardTags SINGLE; // IMPORTANT!!!
-    // For single/core archetypes. Cards that say "poison" and only add the poison archetype and nothing more.
+    // For single/core archetypes. Cards that add unique archetypes and nothing more.
     // KEEP IN MIND THAT IF THE PLAYER DOESN'T HAVE THE "CHOOSE ARCHETYPES ON RUN START" OPTION SELECTED,
     // ONLY CARDS TAGGED WITH THIS WILL BE IN THE RANDOM AUTO-SELECT POOL. TAG YOUR CARDS!
+    // ALL BASEGAME ARCHETYPES ARE PRE-TAGGED. DO NOT ADD SINGLE TAG IF EXPANDING BASE-GAME ARCHETYPES.
+    // Just having the same name is enough.
+
     // This is to prevent OPTIONS/MIXES from being randomly selected in place of an actual archetype:
     // A mod option to enable custom mixes will be added in the future.
 
