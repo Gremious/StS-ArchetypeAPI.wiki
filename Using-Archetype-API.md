@@ -44,8 +44,19 @@ If you are adding cards to an existing archetype like "Poison", name it somethin
 
 You can check the json names of the base classes in the resource folder of this mod to find the correct names. This is in `/src/main/resources/archetypeAPIResources/localization/eng/archetypes/`
 
+If you're expanding the basegame archetypes, don't add the SINGLE tag.
 
-If you're expanding the bsaegame archetypes, don't add the SINGLE tag.
+If you therefore have no tags, just leave it empty i.e. `"TAGS": [],`
+
+--- 
+
+You can see examples of expanding basegame archetypes and creating new ones both, here:
+
+https://github.com/The-Evil-Pickle/Replay-the-Spire/tree/master/src/main/resources/APIJsons/Replay
+
+(Thick defect and Weak silent are brand new defect/silent archetypes, where as the rest are extending basegame ones. Furthremore, they all *need* the fields they have so that API doesn't crash (i.e. `"TAGS": [],` is necessary, just ommiting the entire line will crash, and you still need a unique name and an image as it generates a card specifically for your mod) 
+
+---
 
 4. In the `recievePostInitialize()` in your class with spireInitialiser add the following line of code.
 ```java
