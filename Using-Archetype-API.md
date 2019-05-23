@@ -77,9 +77,13 @@ The file path being the **directory** where you put all the json's, not any actu
 
 (the `/` at the end if important btw)
 
+For a custom character, to make sure you didn't miss any cards, just search for this log:
+`This character has cards not registered with archetype API. Those cards are: [x, y, z]`
+
 5. You are done!
 
 ***
+
 ### "Commented" json. Uncommented verstion for copy-pasting added below.
 ```java
 {
