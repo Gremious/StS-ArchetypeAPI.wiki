@@ -9,7 +9,7 @@
 
 ***
 
-**3. My custom character has 75 cards. How do I know I didn't miss putting any of them in the jsons?**
+**3. My custom character has a bunch of cards. How do I know I didn't miss putting any of them in the jsons?**
 * Start a run with them after enabling ArchAPI and search for the following log:
 
     `12:08:34.628 INFO effects.RandomArchetypeEffect> This character has cards not registered with archetype API. Those cards are: [Card 1, Card 2, Card 3]`
