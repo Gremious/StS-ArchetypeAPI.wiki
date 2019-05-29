@@ -19,7 +19,9 @@ If you can't find it or it's empty - you've added all the cards!
 ***
 
 **4. I am expanding existing basegame archetypes. Do I need to tag them the same way?**
-* No. Basegame archetypes are already pre-tagged. All you have to do is make sure you used an identical archetpe name (i.e. "Poison"), for "My Mod's Poison Expac". Don't tag it Single, as archetypes with the same name include each-other, so you effectively double the chance poison will be roled if you do so. If you're making a brand new type of poison, (e.g. replay the spire's necrotic poison) consider making it a brand new archetype.
+* No. Basegame archetypes are already pre-tagged, so simply leave the tag field empty, e.g. `"TAGS": [],`. 
+
+All you have to do is make sure you used an identical archetpe name i.e. "Poison", for "My Mod's Poison Expac". Don't tag it Single, as archetypes with the same name include each-other, so you effectively double the chance poison will be roled if you do so. If you're making a brand new type of poison, (e.g. replay the spire's necrotic poison) consider making it a brand new archetype instead.
 
 ***
 
