@@ -42,15 +42,11 @@ If you are adding multiple archetypes, make a unique JSON file for each one.
 
 Don't add starter/special rarity cards to the json. Any card added to this file will be added to the reward pool, regardless of type/color/rarity. (This does also mean you can create cool cross-color/curse+ mixes)
 
-If you have a card that fits in multiple ones (for example, "add 1 shiv to your hand and apply 5 poison") - put it in both Shiv and Poison archetypes. Duplicates are cleared so you can put the same card in as many places as you want.
+If you are not sure where to put a card or how to tag an archetype, check out the [FAQ](https://github.com/Gremious/StS-ArchetypeAPI/wiki/FAQ)
 
-If you are adding cards to an existing archetype like "Poison", name it something that differentiate your mod from others/the base game poison class. For exmaple "My Cool Mod's Poison". On the other hand, for the "ARCHETYPE_NAME", set it to the same one arch API uses - "Poison". That way, when a player rolls the basegame poison, yours will be added too. 
+If you are adding cards to an existing archetype like "Poison", name it something that differentiate your mod from others/the base game poison class. For exmaple "My Cool Mod's Poison". On the other hand, for the "ARCHETYPE_NAME", set it to the same one arch API uses - "Poison".
 
 You can check the json names of the base classes in the resource folder of this mod to find the correct names. This is in `/src/main/resources/archetypeAPIResources/localization/eng/archetypes/`
-
-If you're expanding the basegame archetypes, don't add the SINGLE tag.
-
-If you therefore have no tags, just leave it empty i.e. `"TAGS": [],`
 
 --- 
 
@@ -58,7 +54,11 @@ You can see examples of expanding basegame archetypes and creating new ones both
 
 https://github.com/The-Evil-Pickle/Replay-the-Spire/tree/master/src/main/resources/APIJsons/Replay
 
-(Thick defect and Weak silent are brand new defect/silent archetypes, where as the rest are extending basegame ones. Furthremore, they all *need* the fields they have so that API doesn't crash (i.e. `"TAGS": [],` is necessary, just ommiting the entire line will crash, and you still need a unique name and an image as it generates a card specifically for your mod) 
+(Thick defect and Weak silent are brand new defect/silent archetypes, where as the rest are extending basegame ones. Furthremore, they all *need* the fields they have so that API doesn't crash (i.e. `"TAGS": [],` is necessary, ommiting the entire line will crash, and you still need a unique name and an image as it generates a card specifically for your mod) 
+
+An example of implementing it for a custom character can be seen here:
+
+https://github.com/Gremious/StS-DefaultModBase/tree/example/ArchetypeAPI
 
 ---
 
