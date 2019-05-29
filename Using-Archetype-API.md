@@ -15,6 +15,10 @@ The file path being the **directory** where you put all the json's, not any actu
 
 4. Done.
 
+An example of implementing it for a custom character can be seen here:
+
+https://github.com/Gremious/StS-DefaultModBase/tree/example/ArchetypeAPI
+
 ***
 
 ## Detailed version
