@@ -26,7 +26,7 @@ All you have to do is make sure you used an identical archetpe name i.e. "Poison
 ***
 
 **5. I am adding brand new archetypes to existing characters. Do I need to tag them?**
-* Yes, normally this would just be "SINGLE" and nothing else. If you're adding new orbs to the defect, remember to add the "INCLUDE_SUPPORT" tag.
+* Yes, normally this would just be "SINGLE" and nothing else. If you're adding new orbs to the Defect, remember to add the "INCLUDE_SUPPORT" tag.
 
 ***
 
